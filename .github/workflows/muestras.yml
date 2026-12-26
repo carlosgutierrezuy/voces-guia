@@ -1,0 +1,26 @@
+name: Muestras de voz
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        tono: [calida, misteriosa, epica]
+        acento: [espana, latino]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y sox
+      - run: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install qwen-tts==0.1.1
+      - run: python generar.py ${{ matrix.tono }} ${{ matrix.acento }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nara_${{ matrix.tono }}_${{ matrix.acento }}
+          path: salida/*.wav
