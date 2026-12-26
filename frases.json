@@ -1,16 +1,33 @@
 {
-  "muestra": [
-    "Por fin. Te estaba esperando. Soy Nara, y esto es Valoria.",
-    "¿Ves esas luces en el cielo? Son grietas. Por ellas llegan los invasores, y cada noche hay alguna más.",
-    "Aquí estás a salvo: ningún monstruo entra en la aldea. Pero alguien tiene que salir. Ven, te enseño tu casa."
-  ],
+  "muestra": {
+    "Spanish": [
+      "Por fin. Te estaba esperando. Soy Nara, y esto es Valoria.",
+      "¿Ves esas luces en el cielo? Son grietas. Por ellas llegan los invasores, y cada noche hay alguna más.",
+      "Aquí estás a salvo: ningún monstruo entra en la aldea. Pero alguien tiene que salir. Ven, te enseño tu casa."
+    ],
+    "English": [
+      "At last. I've been waiting for you. I am Nara, and this is Valoria.",
+      "Do you see those lights in the sky? They are rifts. The invaders come through them, and every night there is one more.",
+      "You are safe here: no monster ever enters the village. But someone has to go out there. Come, I'll show you your home."
+    ]
+  },
   "tonos": {
     "calida": "Mujer de unos cuarenta años, voz cálida y algo grave. Narra una leyenda de aventuras junto al fuego: ritmo pausado, cercana y con emoción contenida.",
     "misteriosa": "Mujer de unos cuarenta años, voz grave y aterciopelada, casi en susurro. Cuenta un secreto antiguo: ritmo lento, pausas largas, intriga y misterio.",
     "epica": "Mujer de unos cuarenta años, voz firme y profunda. Narra el comienzo de una gran aventura épica: solemne, intensa, con fuerza creciente y esperanza."
   },
   "acentos": {
-    "espana": "Habla español de España, con acento castellano natural.",
-    "latino": "Habla español latinoamericano neutro, con acento natural y seseo."
+    "espana": {
+      "idioma": "Spanish",
+      "voz": "Habla español de España, con acento castellano natural."
+    },
+    "latino": {
+      "idioma": "Spanish",
+      "voz": "Habla español latinoamericano neutro, con acento natural y seseo."
+    },
+    "ingles": {
+      "idioma": "English",
+      "voz": "Speaks natural British English, like a fantasy audiobook narrator."
+    }
   }
 }

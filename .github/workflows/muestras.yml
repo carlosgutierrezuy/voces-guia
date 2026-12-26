@@ -1,5 +1,10 @@
 name: Muestras de voz
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      acentos:
+        description: Lista JSON de acentos
+        default: '["espana", "latino", "ingles"]'
 permissions:
   contents: read
 jobs:
@@ -10,7 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         tono: [calida, misteriosa, epica]
-        acento: [espana, latino]
+        acento: ${{ fromJSON(inputs.acentos) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
